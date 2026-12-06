@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'; img-src 'self' data:"><title>小树日常动作 · 点一点试试看</title><link rel="stylesheet" href="studio.css"></head>
+<body><main>
+<section id="ambient-panel" class="ambient-panel" aria-labelledby="ambient-heading">
+<div class="ambient-copy"><span class="tiny">LITTLE MOMENTS / 日常陪伴</span><h2 id="ambient-heading">点一点，看小树自己玩。</h2><p>选一个动作，右边的小树就会马上回应。无需等待五分钟，也不会改变正式小树的成长。</p>
+<div class="ambient-buttons" aria-label="试试看小树的动作">
+<button data-ambient-preview="shake">抖抖叶子</button><button data-ambient-preview="stretch">伸个懒腰</button><button data-ambient-preview="peek">探头看看</button><button data-ambient-preview="dance">跳一小段舞</button><button data-ambient-preview="listen">戴耳机听歌</button>
+</div>
+<div class="ambient-stage"><label for="ambient-stage">试看的树形</label><select id="ambient-stage"><option value="0">嫩芽</option><option value="3">抽条</option><option value="6">幼树</option><option value="9" selected>成树</option><option value="12">开花</option><option value="fruit">结果</option></select><button id="ambient-stop">收起动作</button></div>
+<p class="ambient-help">全程静音。动作结束后自动恢复轻摆；可以重复点击，也可以中途换一个动作。</p></div>
+<figure><canvas id="ambient-preview" width="480" height="480" aria-label="小树日常动作预览"></canvas><figcaption id="ambient-preview-label" aria-live="polite">点一个动作，看它自己玩一会儿</figcaption></figure>
+</section>
+</main><script type="module" src="ambient-preview.js"></script></body></html>

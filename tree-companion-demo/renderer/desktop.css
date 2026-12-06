@@ -1,0 +1,37 @@
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:transparent;font-family:-apple-system,"PingFang SC",sans-serif;user-select:none}
+#world{position:absolute;inset:0;pointer-events:none}
+#pet{position:absolute;width:260px;height:290px;cursor:grab}
+#pet:active{cursor:grabbing}
+#pet.dragover{border-radius:28px;outline:2px dashed #80975b;background:#dce9bb22}
+#feed-feedback{position:absolute;bottom:45px;left:0;width:260px;padding:10px 12px;border-radius:12px;background:#fafbf4f5;color:#607748;box-shadow:0 4px 18px #31452018;font-size:12px;line-height:1.6;pointer-events:none}
+#pet-tools{position:absolute;bottom:0;left:50%;transform:translateX(-50%);display:flex;gap:7px}
+#pet-tools button{width:35px;height:29px;border:0;border-radius:9px;background:transparent;color:#80975b;font-size:20px;cursor:pointer;text-shadow:0 1px 3px #ffffffe6}
+#pet-tools button:hover{color:#4e6c27;transform:translateY(-1px)}
+#pet-tools button:active{transform:translateY(1px)}
+#pet-tools button:focus-visible{outline:1px solid #80975b;outline-offset:2px}
+.residue{position:absolute;border:0;background:#f8fbe9ee;border-radius:9px;color:#98ac5f;font-size:18px;width:31px;height:27px;cursor:pointer;box-shadow:0 2px 5px #33442210}
+.residue:hover{background:#e4edcc}
+#canopy-ui{position:absolute;inset:0;pointer-events:none;color:#f6f5d9;text-shadow:0 1px 12px #22341180}
+#canopy-ui[hidden]{display:none}
+#canopy-label{position:absolute;bottom:9%;left:0;right:0;text-align:center;font-size:18px;font-weight:300;letter-spacing:5px}
+#canopy-exit{position:absolute;right:30px;top:24px;border:1px solid #f8f6d944;border-radius:24px;background:#26361e55;color:#f8f6df;padding:12px 20px;font:12px -apple-system,"PingFang SC",sans-serif;letter-spacing:2px;cursor:pointer;pointer-events:auto}
+#canopy-exit:hover{background:#26361e99}
+#canopy-exit:focus-visible{outline:2px solid #fff6c9;outline-offset:4px}
+#canopy-exit:disabled{opacity:.5;cursor:default}
+.rest-card{position:absolute;right:32px;bottom:340px;width:295px;padding:18px;border:1px solid #dbe2cd;border-radius:18px;background:#f8faefed;color:#596c43;box-shadow:0 8px 30px #31452014}.rest-card[hidden],.rest-card button[hidden]{display:none}.rest-card h3{font-size:14px;font-weight:500;line-height:1.7;margin:0 0 8px}.rest-card p{font-size:11px;line-height:1.8;margin:0 0 12px}.rest-card button{border:1px solid #d5dfc3;border-radius:12px;background:#f5f8ec;color:#607748;padding:7px 10px;margin:3px;cursor:pointer}.rest-card button:disabled{opacity:.45;cursor:default}
+.rest-card{right:auto;bottom:auto;padding:22px 24px;border-color:#d9dfcc;background:#fafbf4f5;border-radius:5px 22px 22px 22px;box-shadow:0 12px 36px #31452012}
+.rest-card h3{font-size:19px;font-weight:400;line-height:1.6;white-space:pre-line;letter-spacing:.4px;margin-bottom:12px}
+.rest-card p{font-size:11px;line-height:1.9;color:#7d886f;margin-bottom:17px}
+.rest-card button{font:11px -apple-system,"PingFang SC",sans-serif;margin:0 6px 0 0;padding:9px 11px;border-radius:8px}
+.rest-card button[data-rest-action=rest-accept]{background:#607748;border-color:#607748;color:#fff}
+.rest-card button[data-rest-action=rest-later]{background:transparent;border-color:transparent;color:#899278}
+.rest-card button:focus-visible{outline:2px solid #7f9857;outline-offset:3px}
+
+/* Desktop keeps visual controls only; explanations and totals live in the panel. */
+#canopy-label,[data-rest-ui="floating"] [data-rest-title],[data-rest-ui="floating"] [data-rest-detail]{display:none}
+[data-rest-ui="floating"]{padding:4px;border:0;background:transparent;box-shadow:none}
+[data-rest-ui="floating"] button{font-size:23px;width:40px;height:40px;padding:0;border:0;border-radius:50%}
+#rest-tree-hit{position:absolute;z-index:2;border:0;margin:0;padding:0;background:transparent;cursor:pointer;outline:none}
+#rest-tree-hit[hidden]{display:none}
+#rest-tree-hit:focus-visible{outline:1px dashed #b1c580;outline-offset:-8px;border-radius:16px}

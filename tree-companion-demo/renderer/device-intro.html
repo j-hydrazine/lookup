@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'; img-src 'self' data:"><title>抬头见树 · 小屏日常预览</title><link rel="preload" href="../assets/fonts/fusion-pixel-12px-proportional-zh_hans.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="device-intro.css?v=original-flow-1"></head>
+<body class="intro-loading">
+<header class="preview-toolbar"><span>抬头见树 · 小屏预览</span><button id="restart">重新体验 ↻</button></header>
+<main class="preview-main">
+<div class="device-housing"><div id="device-screen" class="device-screen" aria-label="480 × 480 小屏触摸预览">
+<section id="splash" class="screen-page" aria-labelledby="splash-title">
+<h1 id="splash-title" tabindex="-1">抬头见树</h1><button id="enter" class="intro-forward" aria-label="进入打招呼">→</button>
+</section>
+<section id="welcome" class="screen-page" aria-labelledby="hello" hidden>
+<h1 id="hello" tabindex="-1">你好，我是小树。</h1><p class="hello-copy">陪你忙，也陪你歇一会儿。</p><button id="meet" class="intro-forward" aria-label="选择我的小树">→</button>
+</section>
+<section id="choose" class="screen-page" aria-labelledby="choose-title" hidden>
+<button id="back" class="back" aria-label="返回打招呼">‹</button><h1 id="choose-title" tabindex="-1">想和哪棵树做朋友？</h1>
+<div id="trees" class="trees" role="region" aria-roledescription="轮播" aria-label="左右滑动选择幼树"></div>
+<button id="previous" class="arrow previous" aria-label="上一棵">‹</button><button id="next" class="arrow next" aria-label="下一棵">›</button>
+<div class="tree-caption" aria-live="polite" aria-atomic="true"><h2 id="tree-name"></h2></div>
+<button id="plant" class="primary">就种这棵 <span aria-hidden="true">↗</span></button>
+</section>
+<section id="planted" class="screen-page" aria-labelledby="planted-title" hidden>
+<p class="step-label">从今天起</p><div class="planted-tree"><img id="planted-art" alt=""></div><h1 id="planted-title" tabindex="-1">以后，我就住在这里啦。</h1><p class="planted-copy">我们一起，慢慢长大。</p><button id="start" class="primary">你好，小树 <span aria-hidden="true">♡</span></button>
+</section>
+
+</div></div>
+<p id="intro-error" role="alert" hidden></p>
+<p class="preview-caption">480 × 480 · 小屏触摸预览</p><p class="preview-help">选好小树，继续原来的枝叶、小鸟与树荫体验。</p>
+</main>
+<section id="companion" aria-label="原有后续交互预览" hidden></section>
+<script type="module" src="device-intro.js?v=original-flow-1"></script>
+</body></html>

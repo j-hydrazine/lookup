@@ -1,0 +1,8 @@
+/* Shared by the tree picker and the activities that follow it. */
+:root {
+  --tree-button-fill: #c6ff35;
+  --tree-button-hover: #b8ef24;
+  --tree-button-ink: #303928;
+  --tree-button-border: #38422c;
+  --tree-button-shadow: #a5b08e;
+}

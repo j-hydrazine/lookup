@@ -1,0 +1,30 @@
+{
+  "name": "tree-companion-demo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "desktop/main.cjs",
+  "scripts": {
+    "prestart": "bash tools/build-macos-status.sh",
+    "start": "electron .",
+    "test": "node --test tests/model.test.cjs tests/presence.test.cjs tests/motion.test.cjs tests/activity-monitor.test.cjs tests/projection.test.cjs tests/hardware-connection.test.cjs tests/wellbeing.test.cjs tests/inspiration.test.cjs tests/rest-view.test.mjs tests/ambient.test.cjs tests/tap-gesture.test.mjs tests/immersive-start.test.mjs tests/canopy-wire.test.cjs",
+    "test:onboarding": "node tests/onboarding.mjs",
+    "test:taps": "node tests/tap-ui.mjs",
+    "test:ambient": "node tests/ambient-ui.mjs",
+    "test:ambient-return": "node tests/ambient-return.mjs",
+    "test:inspiration": "node tests/inspiration-ui.mjs",
+    "test:desktop": "node tests/desktop.mjs",
+    "test:detection": "node tests/detection.mjs",
+    "test:audio": "node tests/macos-status.mjs",
+    "test:rest": "node tests/wellbeing-ui.mjs",
+    "test:ground": "node tests/ground-leaves.mjs",
+    "test:canopy-art": "node tests/canopy-art.mjs",
+    "test:rest-cross-screen": "node tests/rest-cross-screen.mjs",
+    "test:canopy-play": "node --test tests/canopy-play.test.mjs && node tests/canopy-play-ui.mjs",
+    "test:immersive": "node --test tests/immersive-start.test.mjs tests/canopy-wire.test.cjs && node tests/immersive-canopy.mjs && node tests/canopy-play-ui.mjs"
+  },
+  "devDependencies": {
+    "electron": "45.6.1",
+    "playwright": "1.58.2"
+  }
+}

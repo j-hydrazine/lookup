@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'; img-src 'self' data:"><title>抬头见树 · 小树工作室</title><link rel="stylesheet" href="studio.css"><link rel="stylesheet" href="onboarding.css"><link rel="stylesheet" href="rest-preview.css"></head>
+<body class="intro-loading"><div class="titlebar"><span>抬头见树</span><span class="edition">DESKTOP GARDEN / 001</span></div>
+<main id="studio"><button id="intro-replay">小屏初遇预览 ↗</button>
+<header><div><p class="eyebrow"><i></i> 一点自然，住进日常</p><h1>一株小树，<em>三处风景。</em></h1><p class="intro">住在小屏，走过桌面，在抬头处展开树荫。</p></div><div class="growth-badge"><span id="stage">初生嫩芽</span><small id="growth">第 0 次成长</small></div></header>
+<section class="projection-panel" aria-labelledby="projection-heading">
+<div><span class="tiny">LOOK UP / 003</span><h2 id="projection-heading">头顶的树荫</h2><p id="projection-status" role="status">正在读取显示器…</p></div>
+<div class="projection-controls"><label for="projection-display">树冠显示位置</label><select id="projection-display"><option value="desktop">电脑主屏预览 · 停用投影</option></select><button id="projection-play">展开树荫</button></div>
+<p class="projection-help">投影请设为扩展显示，电脑保留主显示器。点树干三次，苹果落完后点小屏 EXIT 左侧「沉浸休息」。四季播放 30 秒后自动黑屏。点小屏底部 CANOPY 或这里展开，通过小屏 EXIT、收起树荫或 Esc 结束。</p>
+</section>
+<section id="detection-panel" class="detection-panel">
+<div class="detection-heading"><div><span class="tiny">DESK SENSE / 003</span><h2>感知此刻</h2></div><button id="monitor-computer">开启电脑检测</button><button id="monitor-motion">开启红外检测</button></div>
+<div class="detection-grid">
+<div><small>电脑交互</small><strong id="detect-idle">未开启</strong><span id="detect-power">未开启</span></div>
+<div><small>前台应用</small><strong id="detect-app">未开启</strong><span>仅应用名称</span></div>
+<div><small>音频输出</small><strong id="detect-output">未开启</strong><span id="detect-audio-apps"></span></div>
+<div><small>音频输入</small><strong id="detect-input">未开启</strong><span>只检测活动状态，不录音</span></div>
+<div><small>桌前状态</small><strong id="detect-presence">已关闭</strong><span id="detect-reason"></span></div>
+<div><small>使用场景 · 推测</small><strong id="detect-context">待确认</strong><span id="detect-context-reason"></span></div>
+<div class="motion-detail"><small>Mosaico 红外</small><strong id="detect-motion">未开启</strong><span id="detect-motion-detail"></span></div>
+</div><p id="detect-error" role="status"></p></section>
+<section id="rest-card" class="rest-card" data-rest-ui="panel"><h3 data-rest-title>和小树一起，留一点休息时间</h3><p data-rest-detail role="status"></p><div><button data-rest-action="rest-accept">现在休息一会儿</button><button data-rest-action="rest-later">这次先忙</button><button data-rest-action="rest-confirm">我已休息 3 分钟</button><button data-rest-action="rest-cancel">结束这次休息</button></div></section>
+<section id="rest-preview" class="rest-preview" aria-label="跨屏休息邀请预览"></section>
+<section id="ambient-panel" class="ambient-panel" aria-labelledby="ambient-heading">
+<div class="ambient-copy"><span class="tiny">LITTLE MOMENTS / 日常陪伴</span><h2 id="ambient-heading">小树也有自己的小日子。</h2><p>抖抖叶子、伸个懒腰，偶尔戴上耳机，听一首只有它听得见的歌。</p>
+<label class="ambient-switch"><input id="ambient-enabled" type="checkbox" checked>每 5 分钟，来一个小动作</label><p class="ambient-help">轻动作多一点，跳舞和听歌偶尔出现。互动与休息时让路，全程静音。</p><p id="ambient-status" role="status"></p>
+<div class="ambient-buttons" aria-label="试试看小树的动作"><button data-ambient-preview="shake">抖抖叶子</button><button data-ambient-preview="stretch">伸个懒腰</button><button data-ambient-preview="peek">探头看看</button><button data-ambient-preview="dance">跳一小段舞</button><button data-ambient-preview="listen">戴耳机听歌</button></div>
+<div class="ambient-stage"><label for="ambient-stage">试看的树形</label><select id="ambient-stage"><option value="0">嫩芽</option><option value="3">抽条</option><option value="6">幼树</option><option value="9" selected>成树</option><option value="12">开花</option><option value="fruit">结果</option></select><button id="ambient-stop">收起动作</button></div>
+<p class="ambient-help">右侧为独立试看，不改变成长和休息记录。自动动作已接入桌面与面板小屏预览。</p></div>
+<figure><canvas id="ambient-preview" width="480" height="480" aria-label="小树日常动作预览"></canvas><figcaption id="ambient-preview-label" aria-live="polite">点一个动作，看它自己玩一会儿</figcaption></figure>
+</section>
+<section class="garden-grid">
+<article class="device-card"><div class="card-top"><span><i class="status-dot"></i> 小树的家</span><span class="tiny" id="device-status">小屏模拟 · 480 × 480</span></div><div class="device-shell"><canvas id="device" width="480" height="480" aria-label="小屏植物，单拍切换日常状态，双击去桌面"></canvas><div class="device-controls"><button id="device-rest">休息一下</button><button id="device-projection">桌面旅游</button></div><div class="screen-caption" id="screen-caption">拍一下换个日常状态 · 连点两下去桌面</div></div><div class="device-bottom"><span id="home-caption">今天，从一片嫩芽开始。</span><span>01 / HOME</span></div></article>
+<article class="journey-card"><div class="card-top"><span>它的小小旅程</span><span class="tiny">LIVE</span></div><div class="route"><div class="route-node" id="route-home">▦<small>小屏</small></div><div class="route-line"><span id="route-arrow">··········→</span></div><div class="route-node" id="route-desktop">▱<small>电脑桌面</small></div></div><h2 id="headline">准备去桌面散个步？</h2><p class="description" id="description">小树会从边缘探出身子。<br>在那里吃点养分，再带着新叶回来。</p><button id="travel" class="primary">去桌面走走 <span>↗</span></button><button id="canopy" class="canopy-trigger"><span>✳</span> 长成一片树荫 <small>从一片叶子，走进树下</small></button><div class="edge-control"><label for="edge">小屏放在电脑的</label><select id="edge"><option value="left">左边</option><option value="right">右边</option><option value="bottom">下方</option></select></div><div class="hint"><span>✳</span><p>桌面小树的根部可收集灵感。拖入的文件会移动到你设置的灵感文件夹。</p></div></article>
+</section>
+<section id="inspiration-panel" class="inspiration-panel"><div><span class="tiny">INSPIRATION COLLECTION</span><h2>灵感收集</h2><p id="inspiration-count">0 / 19 颗果子 · 已收集 0 份灵感</p><p id="inspiration-path">先设置灵感文件夹；文件会移动到这里，原位置不保留。</p><button id="inspiration-folder">设置灵感文件夹</button><button id="inspiration-open" disabled>打开灵感文件夹</button></div><div id="inspiration-drop" tabindex="0" aria-label="拖入文件收集灵感"><strong>把一份灵感，留在树上</strong><span>拖入文件 · 一份灵感，一颗果子</span><small id="inspiration-feedback">每成功移动一个文件，就长出一颗果子。</small></div><div id="inspiration-list" aria-label="最近收集的灵感"></div></section>
+
+<section class="foliage-preview-panel"><div><span class="tiny">LEAVES / REST</span><h2>休息，也让叶子舒展开</h2><p>第一次忽略就会落叶，连续忽略会越掉越多。接受休息就开始长新叶，休息过程中继续舒展。</p><div class="preview-controls"><button data-foliage-preview="invite">收到提醒</button><button data-foliage-preview="ignore">忽略一次</button><button data-foliage-preview="rest">接受休息，长叶</button><button data-foliage-preview="reset">还原预览</button></div><p id="foliage-preview-label" role="status">仅预览外观，不改变你的树或休息记录</p></div><canvas id="foliage-preview" width="480" height="480" aria-label="可交互的落叶与恢复预览"></canvas></section>
+<footer><div class="journal"><span class="journal-label">生长手记</span><p id="journal">小树醒来了。</p></div><div class="footer-actions"><button id="practice">准备一个练习文件 ↗</button><button id="reset" title="仅重置植物和当前果实，已收集的灵感文件保留">重新发芽</button></div></footer>
+<div class="panel-tools"><span>这里是演示控制面板，收起后小树仍会运行。</span><button id="locate">找回桌面小树</button><button id="hide-panel">收起面板 ↘</button></div>
+<div class="hardware-note" id="hardware-note">小屏模拟模式 · 桌面为独立透明窗口</div>
+</main><script type="module" src="onboarding.js"></script><script type="module" src="studio.js"></script><script type="module" src="detection.js"></script><script type="module" src="foliage-preview.js"></script><script type="module" src="rest-preview.js"></script></body></html>

@@ -1,0 +1,24 @@
+# Dependencies and generated builds
+node_modules/
+.pnpm-store/
+.venv/
+build/
+build-*/
+managed_components/
+.presence-components/
+native/macos-status/bin/
+__pycache__/
+*.pyc
+# Local state, device identity and verification output
+.data/
+.gateway/
+.codex-runs/
+test-results/
+*.log
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.DS_Store
+components/gen_bmgr_codes/

@@ -1,0 +1,4 @@
+#!/bin/sh
+# The pinned engine has an upstream indentation warning under Apple's Clang.
+# Keep warnings enabled; downgrade only that existing upstream warning.
+exec /usr/bin/clang "$@" -Wno-error=misleading-indentation

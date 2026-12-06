@@ -1,0 +1,33 @@
+const test=require('node:test');
+const assert=require('node:assert/strict');
+const {Garden}=require('../shared/model.cjs');
+test('small-screen introduction resumes each step and plants exactly once',()=>{
+ let garden=new Garden({},()=>1234);const id=garden.state.plantId;
+ assert.equal(garden.state.onboarding.step,'splash');
+ assert.equal(garden.introduce('plant'),false);
+ assert.equal(garden.introduce('browse','pink'),false);
+ assert.equal(garden.introduce('enter'),true);
+ assert.equal(garden.introduce('browse','gold'),true);
+ garden=new Garden(garden.snapshot(),()=>2345);
+ assert.deepEqual(garden.state.onboarding,{step:'choose',choice:'gold'});
+ assert.equal(garden.introduce('back'),true);
+ assert.equal(garden.introduce('browse','invalid'),false);
+ assert.equal(garden.introduce('browse','gold'),true);
+ assert.equal(garden.introduce('plant'),true);
+ assert.equal(garden.introduce('plant','pink'),false);
+ assert.equal(garden.state.plantedAt,2345);assert.equal(garden.state.plantId,id);
+ garden=new Garden(garden.snapshot());assert.equal(garden.state.onboarding.step,'planted');
+ assert.equal(garden.introduce('finish'),true);
+ assert.equal(garden.introduce('browse','pink'),false);
+ const restored=new Garden(garden.snapshot());
+ assert.equal(restored.state.species,'gold');assert.equal(restored.state.onboarding.step,'complete');
+ assert.equal(restored.state.plantId,id);assert.equal(restored.state.plantedAt,2345);
+});
+test('existing gardens keep their identity, growth and collection',()=>{
+ const record={id:'idea',name:'idea.txt',path:'/collection/idea.txt'};
+ const garden=new Garden({plantId:'existing',growth:9,inspirations:[record]});
+ assert.equal(garden.state.onboarding.step,'complete');assert.equal(garden.introduce('enter'),false);
+ assert.equal(garden.introduce('plant','pink'),false);
+ assert.equal(garden.state.plantId,'existing');assert.equal(garden.state.growth,9);
+ assert.deepEqual(garden.state.inspirations,[record]);
+});

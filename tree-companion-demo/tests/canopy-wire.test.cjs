@@ -1,0 +1,26 @@
+const {test}=require('node:test');
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const vm=require('node:vm');
+const path=require('node:path');
+const {promisify}=require('node:util');
+test('v6 transports future apple timing, gates stale scene input and retains v5 compatibility',async()=>{
+ let payload,reply;const execFile=()=>{};
+ execFile[promisify.custom]=async(_file,args)=>{payload=args[args.indexOf('--payload')+1];return {stdout:JSON.stringify({ok:true,payload_text:JSON.stringify(reply)})};};
+ const sandbox={module:{exports:{}},require:name=>name==='node:child_process'?{execFile}:require(name),Buffer,Date,setTimeout};
+ vm.runInNewContext(fs.readFileSync(path.join(__dirname,'../desktop/hardware.cjs'),'utf8'),sandbox);
+ const {Hardware}=sandbox.module.exports,now=Date.now(),actions=[];
+ const state={owner:'device',growth:9,revision:2,edge:'bottom',deviceSession:'test:1',scene:{id:42,status:'playing',startedAt:now-15000,edge:'bottom',play:{serial:3,count:3,tapAt:15000,fallAt:15600}}};
+ const h=new Hardware({workspace:'/not-a-real-device',project:'test',deviceId:'test'},()=>state,()=>{},(...a)=>actions.push(a));
+ const capabilities={schema:1,canopy:2,ambient:1,gestures:3,session_sync:1,plant_session:1,bird:1,canopy_play:1};
+ h.last=capabilities;h.primed=true;reply={...capabilities,event:1,action:10,scene_id:42,scene_mode:2};
+ await h.exchange();let fields=payload.split(' ');assert.equal(fields[0],'v6');assert.equal(fields.length,20);assert.equal(fields[17],'3');assert.ok(Number(fields[19])>=-600&&Number(fields[19])<0);assert.equal(actions.length,1);assert.equal(actions[0][0],'canopy-tap');
+ await h.exchange();assert.equal(actions.length,1,'same event is consumed only once');
+ reply={...reply,event:2,scene_id:41};await h.exchange();assert.equal(actions.length,1,'old scene tap cannot affect a new scene');assert.equal(h.ack,2);
+ h.last={...capabilities,immersive_rest:1};state.scene.immersiveAt=now;
+ reply={...capabilities,immersive_rest:1,event:3,action:12,scene_id:42,scene_mode:2};await h.exchange();
+ fields=payload.split(' ');assert.equal(fields[0],'v7');assert.equal(fields.length,21);assert.equal(fields[20],'1');assert.equal(actions.at(-1)[0],'canopy-immersive');
+ const count=actions.length;reply={...reply,event:4,scene_id:41};await h.exchange();assert.equal(actions.length,count,'stale rest action rejected');
+ state.scene.status='leaving';reply={...reply,event:5,scene_id:42};await h.exchange();assert.equal(actions.length,count);assert.equal(payload.split(' ')[20],'0');
+ h.last={...capabilities,canopy_play:undefined};await h.exchange();fields=payload.split(' ');assert.equal(fields[0],'v5');assert.equal(fields.length,17);
+});

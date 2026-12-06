@@ -1,0 +1,87 @@
+@import url("./button-theme.css");
+:root{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;color:#344832;background:#e9ebe3;font-synthesis:none}*{box-sizing:border-box}body{margin:0}button,a{-webkit-tap-highlight-color:transparent}button{font:inherit;cursor:pointer}button:disabled{cursor:default;opacity:.2}[hidden]{display:none!important}button:focus-visible,a:focus-visible{outline:2px solid #718947;outline-offset:3px}h1:focus{outline:0}
+.preview-toolbar{height:64px;display:flex;align-items:center;justify-content:space-between;max-width:860px;margin:auto;padding:0 28px;font-size:12px;color:#7c8872}.preview-toolbar a,.preview-toolbar button{font:inherit;color:#718064;text-decoration:none;background:none;border:0;padding:10px 0}.preview-main{display:flex;flex-direction:column;align-items:center;padding:28px 16px 36px}.device-housing{padding:14px;border-radius:74px;background:linear-gradient(145deg,#f9faf5,#d5dacb);box-shadow:0 3px 0 #c3cbbb,0 22px 45px #5364491a,inset 0 0 0 1px #f9fbf4}.device-screen{width:480px;height:480px;border-radius:60px;overflow:hidden;isolation:isolate;position:relative;background:#faf9f2;box-shadow:0 0 0 1px #cfd7c2;touch-action:pan-y;container-type:inline-size}.screen-page{position:absolute;inset:0;text-align:center;animation:arrive .45s ease both;background:radial-gradient(ellipse at 50% 45%,#fffef8,#f7f7ee);overflow:hidden}.screen-page h1{font-family:"Songti SC","Noto Serif CJK SC",serif;font-weight:500;font-size:28px;letter-spacing:1px;margin:0}.primary{position:absolute;bottom:49px;left:110px;width:260px;height:54px;border:0;border-radius:28px;background:#586e49;color:#fffdf5;display:flex;align-items:center;justify-content:center;gap:28px;font-size:17px;letter-spacing:1px}.primary:hover{background:#657c54}.primary:active{transform:scale(.97)}.primary span{font-size:22px}.screen-note{position:absolute;left:60px;right:60px;bottom:22px;font-size:12px;color:#949f87;letter-spacing:1px}.step-label{position:absolute;top:32px;left:100px;right:100px;font-size:12px;letter-spacing:3px;color:#919b83;margin:0}.back{position:absolute;left:34px;top:24px;width:48px;height:48px;border:0;background:transparent;color:#81916e;font-size:30px;z-index:5}/* The greeting uses the same three supplied drawings as the picker. */
+.hello-trees{position:absolute;left:82px;top:30px;width:316px;height:170px}.hello-tree{position:absolute;object-fit:contain;transform-origin:50% 90%;animation:hello-sway 5.5s ease-in-out infinite;pointer-events:none}.hello-pink{left:-7px;top:-13px;width:153px;height:219px;animation-delay:-1.7s}.hello-green{left:108px;top:18px;width:108px;height:161px;animation-delay:-3.2s}.hello-gold{left:230px;top:18px;width:87px;height:161px;animation-delay:-.5s}#welcome{background:#faf9f2}#hello{color:#715339}#welcome .brand{color:#919a77}#meet{background:#72563d}#meet:hover{background:#836449}
+.brand{position:absolute;top:210px;left:0;right:0;font-size:12px;letter-spacing:5px;color:#929e83;margin:0}#hello{position:absolute;top:244px;left:36px;right:36px;font-size:32px}.hello-copy{position:absolute;top:294px;left:30px;right:30px;margin:0;color:#7f8c71;font-size:16px;letter-spacing:1px}
+#choose-title{position:absolute;top:65px;left:30px;right:30px;font-size:26px}.trees{position:absolute;top:109px;left:0;right:0;height:198px;touch-action:pan-y;user-select:none;overflow:hidden}.tree-card{position:absolute;left:50%;top:4px;width:150px;height:186px;margin-left:-75px;border:0;background:transparent;display:flex;align-items:center;justify-content:center;transition:transform .38s ease,opacity .3s ease}.tree-card svg{width:132px;height:180px;object-fit:contain;pointer-events:none;transform-origin:50% 100%}.tree-card[data-position="0"]{transform:translateX(0);opacity:1}.tree-card[data-position="0"] img{animation:breeze 5s ease-in-out infinite}.tree-card[data-position="-1"]{transform:translateX(-157px) scale(.66);opacity:.4}.tree-card[data-position="1"]{transform:translateX(157px) scale(.66);opacity:.4}.tree-card[data-position="-2"]{transform:translateX(-310px) scale(.6);opacity:0;visibility:hidden}.tree-card[data-position="2"]{transform:translateX(310px) scale(.6);opacity:0;visibility:hidden}.arrow{position:absolute;top:195px;width:48px;height:48px;border:0;background:#f8f9efc9;border-radius:50%;color:#788e5d;font-size:29px;z-index:2}.previous{left:24px}.next{right:24px}.tree-caption{position:absolute;top:300px;left:34px;right:34px}.tree-caption h2{font-family:"Songti SC",serif;font-size:24px;font-weight:500;letter-spacing:4px;margin:0 0 6px}.tree-caption p{font-size:13px;color:#8b967e;margin:0}.dots{position:absolute;left:155px;right:155px;top:344px;height:38px;display:flex;justify-content:center}.dots button{width:44px;height:38px;background:none;border:0;padding:15px 18px}.dots button::after{content:'';display:block;width:8px;height:8px;border-radius:50%;background:#d4dcc8}.dots button[aria-current=true]::after{background:#7e955a}.planted-tree{position:absolute;top:75px;left:155px;width:170px;height:210px}.planted-tree svg{width:100%;height:100%;object-fit:contain;transform-origin:50% 100%;animation:root-in 1s ease both,breeze 5s 1s ease-in-out infinite}.planted-tree::after{content:'';position:absolute;width:88px;height:8px;bottom:-4px;left:41px;border-radius:50%;background:#d8dfc256;filter:blur(3px)}#planted-title{position:absolute;top:306px;left:24px;right:24px;font-size:25px}.planted-copy{position:absolute;left:36px;right:36px;top:344px;margin:0;color:#879578;font-size:14px}#companion-title{position:absolute;left:30px;right:30px;top:65px;font-size:24px}.companion-tree{position:absolute;top:129px;left:130px;width:220px;height:235px;padding:0;background:none;border:0;transform-origin:50% 100%}.companion-tree svg{width:100%;height:100%;object-fit:contain;transform-origin:50% 100%;animation:breeze 5s infinite ease-in-out;pointer-events:none}.companion-tree.waving{animation:wave .85s ease}.companion-line{position:absolute;top:395px;left:40px;right:40px;margin:0;font-size:15px;color:#7b8a6c}.preview-caption{font-size:12px;color:#7c8972;letter-spacing:2px;margin:28px 0 10px}.preview-help{text-align:center;font-size:12px;line-height:1.9;color:#98a18e;margin:0}
+@keyframes hello-sway{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}}@keyframes breeze{0%,100%{transform:rotate(-1.8deg)}50%{transform:rotate(1.8deg)}}@keyframes arrive{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}@keyframes root-in{from{opacity:0;transform:translateY(18px) scale(.84)}to{opacity:1;transform:translateY(0) scale(1)}}@keyframes wave{0%,100%{transform:rotate(0)}25%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}75%{transform:rotate(-3deg)}}
+@media(max-width:550px){.preview-toolbar{padding:0 18px}.preview-main{padding-top:12px}.device-housing{padding:10px;border-radius:calc((100vw - 32px) * .15)}.device-screen{width:calc(100vw - 52px);height:calc(100vw - 52px);border-radius:calc((100vw - 52px) / 8)}.screen-page{width:480px;height:480px;transform-origin:0 0;zoom:calc((100vw - 52px) / 480px)}.preview-caption{margin-top:24px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* A handwritten field notebook, using the supplied trees' warm, loose lines. */
+@font-face{font-family:'Tree Xiaolai';src:url('../assets/fonts/Xiaolai-Regular.ttf') format('truetype');font-style:normal;font-weight:400;font-display:swap}
+.device-screen{--tree-ink:#71543c;--tree-mark:#dce6ae;color:var(--tree-ink);font-family:'Tree Xiaolai','PingFang SC',sans-serif}
+.screen-page,#welcome{background-color:#fbf8ed;background-image:radial-gradient(#9b80500a .6px,transparent .6px);background-size:5px 5px}
+.screen-page h1,.tree-caption h2{font-family:'Tree Xiaolai','PingFang SC',sans-serif;font-weight:400;line-height:1.2;color:var(--tree-ink)}
+#hello{top:246px;font-size:36px;letter-spacing:1px;transform:rotate(-1.4deg);isolation:isolate}
+#hello::after{content:'';position:absolute;left:77px;right:65px;bottom:-2px;height:12px;background:#dce5ae;clip-path:polygon(0 18%,97% 0,100% 70%,2% 100%);z-index:-1;opacity:.8}
+.hello-trees{top:24px}
+.brand,#welcome .brand{top:211px;left:184px;right:auto;width:112px;padding:3px 7px;border:1.5px solid #ae715b;border-radius:2px 4px 1px 3px;font:16px/1.1 'Tree Xiaolai',sans-serif;letter-spacing:3px;color:#a26750;transform:rotate(-4deg)}
+.hello-copy{top:307px;font-size:18px;color:#826f56;letter-spacing:0}
+.primary,#meet{font-family:'Tree Xiaolai','PingFang SC',sans-serif;font-size:23px;letter-spacing:1px;background:#eee8bc;color:#684d36;border:1.6px solid #836448;border-radius:5px 12px 4px 10px;transform:rotate(-1deg);box-shadow:3px 3px 0 #c8ba9738}
+.primary::before{content:'';position:absolute;left:8px;right:6px;top:5px;bottom:4px;border-bottom:1px solid #93795866;border-radius:0 0 5px 3px;pointer-events:none}
+.primary:hover,#meet:hover{background:#e6e4ae}.primary:active{transform:rotate(-1deg) translateY(2px);box-shadow:none}.primary span{font-family:'Tree Xiaolai',sans-serif;font-size:27px}
+.screen-note{font-family:'Tree Xiaolai','PingFang SC',sans-serif;font-size:14px;color:#9b8a6c;letter-spacing:0}
+.step-label{font-family:'Tree Xiaolai',sans-serif;font-size:15px;letter-spacing:2px;color:#9e7b55}
+.step-label::before,.step-label::after{content:'';display:inline-block;width:16px;height:1px;background:#bca786;vertical-align:middle;margin:0 10px;transform:rotate(-8deg)}
+.step-label::after{transform:rotate(7deg)}
+#choose-title{top:63px;font-size:29px;letter-spacing:0;transform:rotate(-.7deg)}
+.tree-caption{top:296px}.tree-caption h2{display:inline-block;position:relative;font-size:28px;letter-spacing:3px;isolation:isolate;margin:0 0 5px;transform:rotate(-2deg)}
+.tree-caption h2::after{content:'';position:absolute;left:-10px;right:-7px;bottom:-1px;height:10px;background:var(--tree-mark);clip-path:polygon(0 20%,96% 0,100% 70%,3% 100%);z-index:-1}
+.tree-caption p{font-family:'Tree Xiaolai',sans-serif;font-size:16px;color:#8d7b60;line-height:1.2}
+.dots button{padding:14px 16px}.dots button::after{width:11px;height:10px;background:#d5cbb5;border-radius:1px;clip-path:polygon(0 53%,26% 6%,100% 0,68% 87%,30% 100%);transform:rotate(-17deg)}
+.dots button[aria-current=true]::after{background:#8e9f50;transform:rotate(15deg) scale(1.25)}
+.device-screen[data-choice=pink]{--tree-mark:#f5d1df}.device-screen[data-choice=gold]{--tree-mark:#f5df87}
+.device-screen[data-choice=pink] #plant{background:#f4dce4}.device-screen[data-choice=gold] #plant{background:#f4e3a9}.device-screen[data-choice=green] #plant{background:#e4e9c0}
+.arrow,.back{font-family:'Tree Xiaolai',sans-serif;color:#8a704f;font-size:32px;background:transparent;border-radius:0}
+#planted-title{font-size:28px;top:306px;letter-spacing:0;transform:rotate(-1deg)}.planted-copy{font-family:'Tree Xiaolai',sans-serif;font-size:17px;color:#8d785c}
+#companion-title{font-size:28px;letter-spacing:1px;transform:rotate(-1deg)}.companion-line{font-family:'Tree Xiaolai',sans-serif;font-size:19px;color:#8d785c}
+
+/* Pixel type keeps an upright integer grid; tree artwork remains the original. */
+@font-face{font-family:'Tree Pixel';src:url('../assets/fonts/fusion-pixel-12px-proportional-zh_hans.woff2') format('woff2');font-style:normal;font-weight:400;font-display:swap}
+.device-screen,.screen-page h1,.tree-caption h2,.primary,#meet,.primary span,.screen-note,.step-label,.tree-caption p,.planted-copy,.companion-line,.arrow,.back{font-family:'Tree Pixel','PingFang SC',sans-serif;font-weight:400;letter-spacing:0}
+.screen-page h1,#hello,#choose-title,.tree-caption h2,#planted-title,#companion-title,.primary,#meet{transform:none}
+#hello{font-size:36px;line-height:1.2;top:247px}#hello::after{height:8px;bottom:-3px;left:70px;right:70px;clip-path:polygon(0 0,96% 0,96% 35%,100% 35%,100% 100%,0 100%)}
+.brand,#welcome .brand{font:12px/16px 'Tree Pixel',sans-serif;top:213px;left:190px;width:100px;height:24px;letter-spacing:0;padding:2px 6px;border:2px solid #a57855;border-radius:0;transform:none}
+.hello-copy{font-family:'Tree Pixel',sans-serif;font-size:12px;line-height:24px;top:305px;letter-spacing:0}
+#choose-title,#planted-title,#companion-title{font-size:24px;line-height:30px}.tree-caption h2{font-size:24px;line-height:28px}.tree-caption p,.planted-copy{font-size:12px;line-height:20px}.tree-caption{top:311px}
+.primary,#meet{font-size:24px;line-height:28px;gap:24px;border:2px solid #806245;border-radius:0;box-shadow:3px 3px 0 #c8ba9777}.primary::before{display:none}.primary span{font-size:24px}.primary:active{transform:translateY(2px);box-shadow:none}
+.step-label,.screen-note{font-size:12px;line-height:18px}.step-label::before,.step-label::after{height:2px;transform:none;width:12px}.companion-line{font-size:12px;line-height:24px}.arrow,.back{font-size:24px}
+.dots button::after,.dots button[aria-current=true]::after{width:8px;height:8px;clip-path:none;border-radius:0;transform:none}
+.hello-trees{left:82px;top:32px;width:316px;height:168px;display:flex;align-items:flex-end;justify-content:space-between;gap:20px}
+.hello-tree,.hello-pink,.hello-green,.hello-gold{position:static;flex:0 0 90px;width:90px;height:154px;transform-origin:50% 100%;animation:root-sway 5.5s ease-in-out infinite}
+.hello-pink{animation-delay:-1.7s}.hello-green{animation-delay:-3.2s}.hello-gold{animation-delay:-.5s}
+.tree-card{align-items:flex-end;padding:0;transform-origin:50% 100%}.tree-card svg{transform-origin:50% 100%}.tree-card[data-position="0"] svg{animation:root-sway 5s ease-in-out infinite}
+@keyframes root-sway{0%,100%{transform:skewX(-1.2deg)}50%{transform:skewX(1.2deg)}}
+@media(prefers-reduced-motion:reduce){.hello-tree,.tree-card[data-position="0"] svg{animation:none}}
+
+/* Three-step introduction: title, greeting, then choosing a tree. */
+:root{background:#d8dad7;color:#363c34}.preview-toolbar,.preview-toolbar a,.preview-toolbar button{color:#687065}.preview-caption{color:#626b5d}.preview-help{color:#7b8276}
+.device-housing{background:linear-gradient(145deg,#f0f1ed,#c9cdc5);box-shadow:0 3px 0 #b8beb2,0 22px 45px #343a2920,inset 0 0 0 1px #f4f5ef}
+.device-screen{--tree-ink:#343a30;--tree-mark:#c6ff35;background:#e5e7e1;color:var(--tree-ink);box-shadow:0 0 0 1px #b8c0b0}
+.screen-page,#welcome{background:#e5e7e1}
+.device-screen[data-choice=pink],.device-screen[data-choice=gold],.device-screen[data-choice=green]{--tree-mark:#c6ff35}
+#splash-title{position:absolute;top:182px;left:24px;right:24px;margin:0;font-family:'Tree Pixel','PingFang SC',sans-serif;font-size:60px;line-height:72px;letter-spacing:6px;color:#343a30}
+.intro-forward,#meet{position:absolute;left:204px;bottom:66px;width:72px;height:64px;padding:0;display:grid;place-items:center;font-family:'Tree Pixel','PingFang SC',sans-serif;font-size:36px;line-height:48px;letter-spacing:0;color:var(--tree-button-ink);background:var(--tree-button-fill);border:0;border-radius:0;box-shadow:none;transform:none}
+.intro-forward:hover,#meet:hover{background:var(--tree-button-hover)}.intro-forward:active,#meet:active{transform:translateY(2px);box-shadow:none}
+#hello{top:179px;left:24px;right:24px;font-size:36px;line-height:44px;color:#343a30}
+#hello::after{left:58px;right:58px;bottom:-2px;height:8px;background:#c6ff35;opacity:1}
+.hello-copy{top:247px;left:24px;right:24px;font-size:12px;line-height:24px;color:#68715f}
+.primary,.device-screen[data-choice=pink] #plant,.device-screen[data-choice=gold] #plant,.device-screen[data-choice=green] #plant{background:var(--tree-button-fill);border:2px solid var(--tree-button-border);color:var(--tree-button-ink);box-shadow:3px 3px 0 var(--tree-button-shadow)}
+.primary:hover,.device-screen[data-choice] #plant:hover{background:var(--tree-button-hover)}.tree-caption h2::after{background:#c6ff35}.tree-caption h2,.screen-page h1{color:#343a30}
+.arrow,.back{color:#5d6851}.dots button::after{background:#bac1b1}.dots button[aria-current=true]::after{background:#677e36;box-shadow:0 0 0 3px #c6ff35}
+.step-label,.screen-note,.planted-copy,.companion-line{color:#68715f}.step-label::before,.step-label::after{background:#a7b09b}.planted-tree::after{background:#a9b69538}
+
+/* Keep the picker focused on the trees and its primary action. */
+#choose-title{top:47px}
+
+/* Keep the screen inert until its saved introduction has loaded. */
+.intro-loading .device-screen{visibility:hidden}
+#intro-error{max-width:480px;margin:18px 0 0;color:#85453e;font-size:13px;text-align:center}
+.preview-toolbar{-webkit-app-region:drag}.preview-toolbar a,.preview-toolbar button{-webkit-app-region:no-drag}
+
+/* Match the original preview page and its small-screen canvas. */
+:root,body{background:#f0f1e8}
+.device-screen,.screen-page,#welcome{background:#faf9f2}
+#companion{width:100%}
+#original-flow{display:block;width:100%;height:calc(100vh - 64px);min-height:760px;border:0;background:#f0f1e8}
