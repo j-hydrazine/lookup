@@ -8,6 +8,12 @@
 
 https://github.com/user-attachments/assets/8cdf1962-e95e-4c0d-b2b3-3e763756e31b
 
+## 项目展板
+
+[![抬头见树项目展板，展示小树的成长、桌面互动与休息投影](docs/lookup-poster.png)](https://raw.githubusercontent.com/j-hydrazine/lookup/main/docs/lookup-poster.png)
+
+## 源码说明
+
 这是 2026-12-06 整理的源码快照，包含 Electron 桌面程序、素材和 ESP-Mosaico 小屏应用源码。它不是已签名的安装包；依赖、编译产物、个人存档和设备配置均不包含在仓库中。
 
 ## 快速开始：桌面预览
